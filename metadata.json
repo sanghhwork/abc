@@ -1,0 +1,6 @@
+{
+  "name": "Tiệm cây nhà Gạo",
+  "description": "Tiệm cây nhà Gạo — Hoa, Cây cảnh nội thất & Cây công trình được tuyển chọn kỹ lưỡng, mang hơi thở thiên nhiên vào không gian sống.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

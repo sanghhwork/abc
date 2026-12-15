@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tiệm cây nhà Gạo — Hoa, Cây cảnh &amp; Cây công trình</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&amp;family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "primary": "#113425",
+            "outline": "#727973",
+            "surface-container-high": "#eae8e2",
+            "secondary-container": "#d9e7ce",
+            "inverse-on-surface": "#f3f1eb",
+            "on-tertiary": "#ffffff",
+            "on-secondary": "#ffffff",
+            "inverse-surface": "#30312d",
+            "on-secondary-fixed-variant": "#3e4a38",
+            "outline-variant": "#c1c8c2",
+            "on-primary": "#ffffff",
+            "on-error": "#ffffff",
+            "secondary": "#55624f",
+            "primary-fixed-dim": "#a9cfb9",
+            "surface-container-lowest": "#ffffff",
+            "surface-variant": "#e4e2dd",
+            "on-primary-container": "#95baa4",
+            "error": "#ba1a1a",
+            "surface-bright": "#fbf9f3",
+            "on-surface-variant": "#414844",
+            "surface-container": "#f0eee8",
+            "tertiary-container": "#703219",
+            "secondary-fixed": "#d9e7ce",
+            "surface-container-low": "#f5f3ed",
+            "surface": "#fbf9f3",
+            "surface-tint": "#436653",
+            "error-container": "#ffdad6",
+            "on-primary-fixed-variant": "#2c4e3c",
+            "on-surface": "#1b1c18",
+            "on-background": "#1b1c18",
+            "on-tertiary-container": "#f49b7b",
+            "on-error-container": "#93000a",
+            "on-primary-fixed": "#002113",
+            "secondary-fixed-dim": "#bdcbb3",
+            "primary-fixed": "#c5ebd4",
+            "primary-container": "#294b3a",
+            "on-secondary-container": "#5b6854",
+            "on-tertiary-fixed": "#380d00",
+            "on-tertiary-fixed-variant": "#73341b",
+            "tertiary-fixed-dim": "#ffb59b",
+            "surface-dim": "#dcdad4",
+            "surface-container-highest": "#e4e2dd",
+            "inverse-primary": "#a9cfb9",
+            "background": "#fbf9f3",
+            "tertiary-fixed": "#ffdbcf",
+            "tertiary": "#531c06",
+            "on-secondary-fixed": "#131e0f"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {},
+          "fontFamily": {
+            "headline": [
+              "EB Garamond"
+            ],
+            "display": [
+              "EB Garamond"
+            ],
+            "body": [
+              "Be Vietnam Pro"
+            ],
+            "label": [
+              "Be Vietnam Pro"
+            ]
+          },
+          "fontSize": {}
+        },
+      },
+    }
+  </script>
+<style>
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-fixed selection:text-on-primary-fixed overflow-x-hidden">
+<!-- Sticky TopNavBar -->
+<header class="sticky top-0 z-50 w-full bg-surface/95 backdrop-blur-md shadow-sm">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto px-4 md:px-8 py-4">
+<a class="font-headline text-2xl font-bold text-primary tracking-tight focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" href="#trang-chu">
+        Tiệm cây nhà Gạo
+      </a>
+<nav aria-label="Điều hướng chính" class="hidden md:flex items-center gap-8">
+<a class="text-primary font-semibold border-b-2 border-primary pb-1 hover:text-primary transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm" href="#trang-chu">Trang chủ</a>
+<a class="text-on-surface-variant font-body hover:text-primary transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm" data-filter-link="Hoa" href="#danh-muc">Hoa</a>
+<a class="text-on-surface-variant font-body hover:text-primary transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm" data-filter-link="Cây cảnh" href="#danh-muc">Cây cảnh</a>
+<a class="text-on-surface-variant font-body hover:text-primary transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm" data-filter-link="Cây công trình" href="#danh-muc">Cây công trình</a>
+<a class="text-on-surface-variant font-body hover:text-primary transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm" href="#lien-he">Liên hệ</a>
+</nav>
+<div class="flex items-center gap-3">
+<a class="hidden sm:inline-flex items-center justify-center bg-primary-container text-on-primary px-5 py-2.5 rounded-full text-sm font-medium hover:bg-primary active:scale-95 transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface" href="#lien-he">
+          Liên hệ ngay
+        </a>
+<button aria-controls="mobile-menu" aria-expanded="false" aria-label="Mở menu điều hướng" class="md:hidden inline-flex items-center justify-center p-2 rounded-lg text-primary hover:bg-surface-container-high active:scale-95 transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Navigation Drawer -->
+<div class="hidden md:hidden bg-surface-container-low px-4 pb-6 pt-2 shadow-sm" id="mobile-menu">
+<nav aria-label="Điều hướng di động" class="flex flex-col gap-3">
+<a class="mobile-nav-link text-primary font-semibold py-2 px-3 rounded-lg bg-secondary-container/40" href="#trang-chu">Trang chủ</a>
+<a class="mobile-nav-link text-on-surface-variant font-body py-2 px-3 rounded-lg hover:bg-surface-container-high hover:text-primary transition-colors duration-200" data-filter-link="Hoa" href="#danh-muc">Hoa</a>
+<a class="mobile-nav-link text-on-surface-variant font-body py-2 px-3 rounded-lg hover:bg-surface-container-high hover:text-primary transition-colors duration-200" data-filter-link="Cây cảnh" href="#danh-muc">Cây cảnh</a>
+<a class="mobile-nav-link text-on-surface-variant font-body py-2 px-3 rounded-lg hover:bg-surface-container-high hover:text-primary transition-colors duration-200" data-filter-link="Cây công trình" href="#danh-muc">Cây công trình</a>
+<a class="mobile-nav-link text-on-surface-variant font-body py-2 px-3 rounded-lg hover:bg-surface-container-high hover:text-primary transition-colors duration-200" href="#lien-he">Liên hệ</a>
+<a class="mobile-nav-link mt-2 inline-flex items-center justify-center bg-primary-container text-on-primary px-5 py-2.5 rounded-full text-sm font-medium hover:bg-primary transition-colors duration-200" href="#lien-he">
+          Liên hệ ngay
+        </a>
+</nav>
+</div>
+</header>
+<main>
+<!-- Centered Immersive Hero -->
+<section class="relative w-full max-w-7xl mx-auto px-4 md:px-8 pt-6 pb-16 md:pt-8 md:pb-24" id="trang-chu">
+<div class="relative overflow-hidden rounded-xl bg-surface-container-high min-h-[520px] md:min-h-[600px] flex items-center justify-center text-center shadow-sm">
+<img alt="Không gian xanh với hoa và cây cảnh tại Tiệm cây nhà Gạo" class="absolute inset-0 w-full h-full object-cover" data-alt="A serene, sunlit Vietnamese botanical garden and flower shop showcase featuring lush green ornamental plants, delicate fresh seasonal blooms in warm ivory and muted terracotta ceramic pots, soft natural morning daylight filtering through foliage, calm editorial photography style with warm ivory and deep botanical green tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSpX6kTJCZekErVNjwiUsrZdzXitcqHcwUHCVf1s7NxQ_bdizcutg-rKM7wfYMm6wAqprpJyz9Zf8j4p9SdacPJLeh3DLg5IGMPIgbNVg7BZH-ifTFQ1lD-u_8q9ACirg9Y2E9Q8MXaZQoGULHj41n3jwiCVDIEEDk32YfgRdVyef8qfCLBh2t45Dlff6RU03QITS7_bLqYkqbuEGVmERaNBpBXAJWG8NHOrkyqn3He55j-XzdPR1rFXfua-sf1A"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/45 to-primary/30"></div>
+<div class="relative z-10 max-w-2xl mx-auto px-6 py-12 flex flex-col items-center">
+<span class="inline-block px-4 py-1.5 rounded-full bg-surface/90 text-primary text-xs font-medium tracking-wide mb-5 backdrop-blur-sm">
+            Không gian xanh cho ngôi nhà của bạn
+          </span>
+<h1 class="font-headline text-4xl sm:text-5xl md:text-6xl font-bold text-on-primary leading-tight mb-4">
+            Hơi thở thiên nhiên trong từng nhành lá
+          </h1>
+<p class="text-on-primary/95 text-base sm:text-lg font-light leading-relaxed mb-8 max-w-xl">
+            Tiệm cây nhà Gạo giới thiệu các dòng hoa tươi, cây cảnh nội thất và cây công trình được tuyển chọn kỹ lưỡng, mang lại sự thư thái cho mọi không gian sống.
+          </p>
+<a class="inline-flex items-center gap-2 bg-surface text-primary px-7 py-3.5 rounded-full font-medium text-sm sm:text-base hover:bg-primary-fixed active:scale-95 transition-all duration-200 shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-surface focus-visible:ring-offset-2 focus-visible:ring-offset-primary" href="#san-pham">
+<span>Khám phá sản phẩm</span>
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Category Shortcuts -->
+<section class="w-full max-w-7xl mx-auto px-4 md:px-8 py-12 md:py-16" id="danh-muc">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+<div>
+<p class="text-xs font-medium text-secondary uppercase tracking-wider mb-2">Danh mục chính</p>
+<h2 class="font-headline text-3xl md:text-4xl font-bold text-primary">Lựa chọn theo nhu cầu</h2>
+</div>
+<p class="text-on-surface-variant text-sm max-w-md">
+          Khám phá ba nhóm cây trồng chủ đạo tại tiệm, phù hợp từ góc bàn làm việc đến sân vườn và công trình kiến trúc.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Category 1: Hoa -->
+<button class="group relative overflow-hidden rounded-xl bg-surface-container-lowest text-left shadow-sm hover:shadow-md transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface" data-category-card="Hoa" type="button">
+<div class="aspect-[4/3] w-full overflow-hidden">
+<img alt="Danh mục Hoa" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 motion-reduce:transform-none" data-alt="Close-up editorial photograph of fresh blooming garden flowers in soft cream, muted blush, and warm terracotta hues arranged in a minimalist ceramic vase, set against a calm warm ivory background with soft natural window light and deep botanical green foliage." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgVGGmEPZWFVDncHkRTD9VojJl79qNEA0HyxSpJvNaHVAAk-Uc7MizUdBZpA661DNAyPGfb7oXwg3YrF69rV80n9_7XprBG2T6r3FE4dNDtjHoTXOjjrWEJSfHo6DdxEj35JzQlhohsQHDfGtADaaaDPkCIg1IWsa35ayBt14tgZtS7K-XP6L6b4y_aNOGmCYCWHuaL8ZaykSSEYMEwZNgDXb-zW-M6ckGLHKAT9Ar4TBjT5RPPwKOpWSLfBUNmQ"/>
+</div>
+<div class="p-6 flex items-center justify-between bg-surface-container-lowest">
+<div>
+<h3 class="font-headline text-2xl font-bold text-primary mb-1">Hoa</h3>
+<p class="text-sm text-on-surface-variant">Hoa chậu, hoa trang trí theo mùa</p>
+</div>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform duration-200 motion-reduce:transform-none">arrow_forward</span>
+</div>
+</button>
+<!-- Category 2: Cây cảnh -->
+<button class="group relative overflow-hidden rounded-xl bg-surface-container-lowest text-left shadow-sm hover:shadow-md transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface" data-category-card="Cây cảnh" type="button">
+<div class="aspect-[4/3] w-full overflow-hidden">
+<img alt="Danh mục Cây cảnh" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 motion-reduce:transform-none" data-alt="Refined indoor ornamental houseplant with lush deep green leaves planted in a matte terracotta and warm ivory ceramic pot, placed in a bright minimalist living room corner with soft diffused daylight, calm botanical aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcut9U0c7jEN8FBSfEX4hnUlEloN_IJEfDSqpRK9U13EFKUphbbNiG4G3UfwEvYhuRdS-DttBdqcQK_BLViVFEF_ZamKwpjQPxbXnYYVKOqYQ_wevQ01lyqeCIt3L6wdjSdjBOY97Z9db6D6o9hfwZsS07BJ6SodYTkS23vVLEcy540GXS2qx21Kv4JC95nXg7KdXmcOfR5G7YZcDMiq1hyNKRRuL3GfyEtlMg_IJ-CnN0hi8fWc-bF6CR1N0uLw"/>
+</div>
+<div class="p-6 flex items-center justify-between bg-surface-container-lowest">
+<div>
+<h3 class="font-headline text-2xl font-bold text-primary mb-1">Cây cảnh</h3>
+<p class="text-sm text-on-surface-variant">Cây nội thất, cây để bàn và ban công</p>
+</div>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform duration-200 motion-reduce:transform-none">arrow_forward</span>
+</div>
+</button>
+<!-- Category 3: Cây công trình -->
+<button class="group relative overflow-hidden rounded-xl bg-surface-container-lowest text-left shadow-sm hover:shadow-md transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface" data-category-card="Cây công trình" type="button">
+<div class="aspect-[4/3] w-full overflow-hidden">
+<img alt="Danh mục Cây công trình" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 motion-reduce:transform-none" data-alt="Architectural outdoor landscaping trees with graceful canopies and rich deep green foliage lining a serene courtyard pathway with warm natural stone and ivory walls, soft morning sunlight, calm botanical storefront photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCS3mlYswTa6d_sS3HrEZhkgAirqVRS_796Cfav3CKIkBTEpD3BCt4DggYr09bqAe5wBUG-xsCSgiYWUnKNGgr3TybR60dgFwYC7QdlE47D8CGEfM09AAE_A9N66mgfb0cSU9RVOEsRhNF_6l6z8unydpGKXvVSZ4eAUanY98azm0vi4KPP1Necyg1fn5IZoQtUDXj8L2cSqzmkfLYA6yU40kKzPN0ormYqy-L12RCJnNmIPyHJrcX6Ty29cMd6xw"/>
+</div>
+<div class="p-6 flex items-center justify-between bg-surface-container-lowest">
+<div>
+<h3 class="font-headline text-2xl font-bold text-primary mb-1">Cây công trình</h3>
+<p class="text-sm text-on-surface-variant">Cây bóng mát, cây sân vườn &amp; cảnh quan</p>
+</div>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform duration-200 motion-reduce:transform-none">arrow_forward</span>
+</div>
+</button>
+</div>
+</section>
+<!-- Catalog Entry Point (Search & Filter Bar) -->
+<section aria-label="Tìm kiếm và lọc sản phẩm" class="w-full max-w-7xl mx-auto px-4 md:px-8 pt-4 pb-6">
+<div class="bg-surface-container-low rounded-xl p-5 md:p-6 flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4">
+<div class="relative flex-1 max-w-md">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-xl pointer-events-none">search</span>
+<input aria-label="Tìm kiếm sản phẩm" class="w-full pl-11 pr-4 py-2.5 rounded-full bg-surface-container-lowest border border-outline-variant/60 text-sm text-on-surface placeholder:text-outline focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all" id="catalog-search" placeholder="Tìm kiếm sản phẩm..." type="search"/>
+</div>
+<div aria-label="Lọc theo danh mục" class="flex flex-wrap items-center gap-2" role="group">
+<button class="filter-btn px-4 py-2 rounded-full text-sm font-medium bg-primary-container text-on-primary transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary" data-filter="Tất cả" type="button">
+            Tất cả
+          </button>
+<button class="filter-btn px-4 py-2 rounded-full text-sm font-medium bg-surface-container-lowest text-on-surface-variant hover:text-primary hover:bg-secondary-container/50 transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary" data-filter="Hoa" type="button">
+            Hoa
+          </button>
+<button class="filter-btn px-4 py-2 rounded-full text-sm font-medium bg-surface-container-lowest text-on-surface-variant hover:text-primary hover:bg-secondary-container/50 transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary" data-filter="Cây cảnh" type="button">
+            Cây cảnh
+          </button>
+<button class="filter-btn px-4 py-2 rounded-full text-sm font-medium bg-surface-container-lowest text-on-surface-variant hover:text-primary hover:bg-secondary-container/50 transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary" data-filter="Cây công trình" type="button">
+            Cây công trình
+          </button>
+</div>
+</div>
+</section>
+<!-- Featured Products Section -->
+<section class="w-full max-w-7xl mx-auto px-4 md:px-8 py-8 md:py-12" id="san-pham">
+<div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-3">
+<div>
+<h2 class="font-headline text-3xl md:text-4xl font-bold text-primary">Sản phẩm được giới thiệu</h2>
+<p class="text-on-surface-variant text-sm mt-2">Một số mẫu hoa và cây trồng tiêu biểu hiện có tại Tiệm cây nhà Gạo.</p>
+</div>
+<p class="text-xs text-on-surface-variant font-medium" id="product-count">Hiển thị 6 sản phẩm</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8" id="product-grid">
+<!-- Product 1 -->
+<article class="product-card group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300" data-category="Cây cảnh" data-name="Cây Bàng Singapore">
+<a class="block aspect-[4/3] overflow-hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-primary" href="#lien-he">
+<img alt="Cây Bàng Singapore" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 motion-reduce:transform-none" data-alt="A healthy Fiddle Leaf Fig tree (Cây Bàng Singapore) with large glossy deep green leaves in a textured warm ivory ceramic planter, photographed in a calm sunlit minimalist room with soft shadows and natural botanical tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxPdekGgYSYWCk2armOnIcBFe0rsGcvNlDcvRI3URnLL9ego9bVYyLoQpwdnU49qteRiVHeQSczIBpdB8VCK1p7523lhpmAVE21Ft9HSsiR5ZHpEQ0TZqkkdZlW2uMb1Cu6H_7awfrSE83k9Ce96xIeW3v5ON6mw63vgU1u8uMxA_nTdDD0SHENUho6G7XeOEIXMOxAgtvTWl9wZPLFDJSZ3o1ZgE5-ZJJznWGvfEDkxnMIBTX43VRezLz85iaSA"/>
+</a>
+<div class="p-6 flex flex-col flex-1 justify-between">
+<div>
+<span class="inline-block text-xs font-medium text-secondary bg-secondary-container/60 px-2.5 py-1 rounded-full mb-3">Cây cảnh</span>
+<h3 class="font-headline text-xl font-bold text-primary mb-2">Cây Bàng Singapore</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-5">
+                Dáng cây thanh lịch với tán lá xanh đậm bản rộng, phù hợp đặt tại phòng khách hoặc văn phòng có ánh sáng gián tiếp.
+              </p>
+</div>
+<a class="inline-flex items-center justify-between w-full pt-4 border-t border-surface-container-high text-sm font-medium text-primary hover:text-tertiary-container transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" href="#lien-he">
+<span>Liên hệ báo giá</span>
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Product 2 -->
+<article class="product-card group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300" data-category="Hoa" data-name="Hoa Hồng Cổ Sapa">
+<a class="block aspect-[4/3] overflow-hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-primary" href="#lien-he">
+<img alt="Hoa Hồng Cổ Sapa" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 motion-reduce:transform-none" data-alt="Delicate blooming pink heritage roses (Hoa Hồng Cổ Sapa) in a rustic terracotta pot on a sunlit garden terrace, soft morning light, warm ivory background, deep green leaves, calm editorial botanical photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKBca0rUcpqZQbr585kjEnAXSzWoowWN-IMY9lIlRxEY4VcFYf0xK9Gn17k634vxw25owo9bBDPaWCvtWuggHYLtnPkubWzoq3G4UvktsFrZx3gbD7WNRqHY_4dOO_WBhqJEO3-h30bA93NiLzTDME3Jr_mxswckQkrtA7X8AkuO9nBtBCXv1LRBmLkOpvBPKEwH167aQj8c-wyjSuf9d9TOVSeQ6sGk5YJ5UOQbgh_JzV_Zw4RdxE2NYV9Y_hAg"/>
+</a>
+<div class="p-6 flex flex-col flex-1 justify-between">
+<div>
+<span class="inline-block text-xs font-medium text-tertiary-container bg-tertiary-fixed/50 px-2.5 py-1 rounded-full mb-3">Hoa</span>
+<h3 class="font-headline text-xl font-bold text-primary mb-2">Hoa Hồng Cổ Sapa</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-5">
+                Sắc hồng phớt dịu dàng cùng hương thơm thoang thoảng, thích hợp trồng chậu ban công hoặc tiểu cảnh sân vườn.
+              </p>
+</div>
+<a class="inline-flex items-center justify-between w-full pt-4 border-t border-surface-container-high text-sm font-medium text-primary hover:text-tertiary-container transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" href="#lien-he">
+<span>Liên hệ báo giá</span>
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Product 3 -->
+<article class="product-card group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300" data-category="Cây công trình" data-name="Cây Lộc Vừng">
+<a class="block aspect-[4/3] overflow-hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-primary" href="#lien-he">
+<img alt="Cây Lộc Vừng" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 motion-reduce:transform-none" data-alt="A mature Barringtonia acutangula landscaping tree (Cây Lộc Vừng) with lush green canopy and graceful branches in a serene Vietnamese courtyard garden, soft natural daylight, warm ivory stone architecture and deep botanical greens." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhxNjDHk3hUc0tERsFQ7Mjiw_Yc1Xu5c4ZMHYTko8YD1doyJiS5PA84AIPF-DfqpVEj1lsAEOm7GDwH-1ihA6nru8giLt7znq4wf_S7-9y-cD_DoVmkJaAg_roAMZvy7lLGy8uXnCQIE4OEdlH0d89W0FgA8jGAuJK1SlDmsH_lvjNcFhK3hKzcC-C5oFPOfYbPXYC-_hr3W6OhkOiiOWjXpv9cmRLTDlYVpIlVu8nBnBHjBEVzzBnTEk-MGnC5Q"/>
+</a>
+<div class="p-6 flex flex-col flex-1 justify-between">
+<div>
+<span class="inline-block text-xs font-medium text-secondary bg-secondary-container/60 px-2.5 py-1 rounded-full mb-3">Cây công trình</span>
+<h3 class="font-headline text-xl font-bold text-primary mb-2">Cây Lộc Vừng</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-5">
+                Thân gỗ vững chãi, tán lá râm mát quanh năm, thường được lựa chọn cho khuôn viên nhà vườn và không gian công trình.
+              </p>
+</div>
+<a class="inline-flex items-center justify-between w-full pt-4 border-t border-surface-container-high text-sm font-medium text-primary hover:text-tertiary-container transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" href="#lien-he">
+<span>Liên hệ báo giá</span>
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Product 4 -->
+<article class="product-card group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300" data-category="Cây cảnh" data-name="Cây Trầu Bà Nam Mỹ">
+<a class="block aspect-[4/3] overflow-hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-primary" href="#lien-he">
+<img alt="Cây Trầu Bà Nam Mỹ" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 motion-reduce:transform-none" data-alt="A lush Monstera deliciosa plant (Cây Trầu Bà Nam Mỹ) with sculpted fenestrated deep green leaves in a minimalist warm ivory ceramic pot, soft indoor natural lighting, calm botanical interior aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxJq_yAyXHg4S8oVCyT-ZZ6-BvKhW94W8OaHVHPxZNb6PXTcEt0sKKoKXHPQTvoumD3AFdPzLZ_3Pw89fcj7qT6DJpyvb4Z2YNM1pMqWJUYCZX6AZixqsOqTPigCBBWnEtqOaiLT2wjbrq3OSHF1gLB8l805WrZZgTZcfqvXOdK_MbRN5VAIw_B-uiiq-XUj26T-fZIqOa3fFbySedC4kEUKkt8cp1i9kx2uvvMjnl2w2wbEHZl6AqNDeK75JDLQ"/>
+</a>
+<div class="p-6 flex flex-col flex-1 justify-between">
+<div>
+<span class="inline-block text-xs font-medium text-secondary bg-secondary-container/60 px-2.5 py-1 rounded-full mb-3">Cây cảnh</span>
+<h3 class="font-headline text-xl font-bold text-primary mb-2">Cây Trầu Bà Nam Mỹ</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-5">
+                Lá xẻ thùy tự nhiên tạo điểm nhấn hiện đại, dễ thích nghi với môi trường trong nhà và không gian làm việc.
+              </p>
+</div>
+<a class="inline-flex items-center justify-between w-full pt-4 border-t border-surface-container-high text-sm font-medium text-primary hover:text-tertiary-container transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" href="#lien-he">
+<span>Liên hệ báo giá</span>
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Product 5 -->
+<article class="product-card group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300" data-category="Hoa" data-name="Hoa Cẩm Tú Cầu">
+<a class="block aspect-[4/3] overflow-hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-primary" href="#lien-he">
+<img alt="Hoa Cẩm Tú Cầu" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 motion-reduce:transform-none" data-alt="Soft pastel blue and cream hydrangea blooms (Hoa Cẩm Tú Cầu) growing in a matte sage and terracotta planter, gentle morning sunlight, warm ivory backdrop, refined botanical storefront photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6LdYXerEmsCzplDnWZY7EvUd0by2b4u1AtCCl5EoEd6-nD7RzAM0vJZrLzpH75iUwfR2ZjxyTEeDCeTo79KDjzxkGVT0BqZSh69jP-268OwwMrw9P3ts4QsW-YXB950cw6aDHz0g-A9WEJWMaW02IcOq3947_Q1JVNsRTjnT6OozZfmIYPokDZmOS7TA-3z4xjF-thBL8ZMkpHwe62XnXyrq8LXoqSG6Cabt1xW14QdLq9mlQCeWuLXh1TbafdA"/>
+</a>
+<div class="p-6 flex flex-col flex-1 justify-between">
+<div>
+<span class="inline-block text-xs font-medium text-tertiary-container bg-tertiary-fixed/50 px-2.5 py-1 rounded-full mb-3">Hoa</span>
+<h3 class="font-headline text-xl font-bold text-primary mb-2">Hoa Cẩm Tú Cầu</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-5">
+                Cụm hoa tròn đầy đặn với sắc xanh dịu mắt, mang lại cảm giác nhẹ nhàng cho hiên nhà hoặc góc sân vườn mát mẻ.
+              </p>
+</div>
+<a class="inline-flex items-center justify-between w-full pt-4 border-t border-surface-container-high text-sm font-medium text-primary hover:text-tertiary-container transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" href="#lien-he">
+<span>Liên hệ báo giá</span>
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Product 6 -->
+<article class="product-card group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300" data-category="Cây công trình" data-name="Cây Chuông Vàng">
+<a class="block aspect-[4/3] overflow-hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-primary" href="#lien-he">
+<img alt="Cây Chuông Vàng" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 motion-reduce:transform-none" data-alt="A bright golden trumpet tree (Cây Chuông Vàng) in full yellow blossom along a peaceful landscaped walkway, warm sunlight, deep green foliage and warm ivory architectural walls, calm editorial style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcV231qOSUvNmU0aR2BMlMh08-KEqJM3u_CAirsaqUQrjkkcVtUetaL7LjrWTlugVFSQobKzNHG1HYlhNz6FgGSt7bawTeqlnc46fdmetflXCkl1BGyAR50zt8QyPOfEi7p3GM-4bp7K99KnDG8wd2nbi_2vzXFl6EyYzpuEU7wRP241sKOhUg333RtAtXQR921ZFD9TPzoLZH2PPFHDliayCtzBaTyIs1fthrF7FhTZy2bnBQweMMR3jNsQyS_w"/>
+</a>
+<div class="p-6 flex flex-col flex-1 justify-between">
+<div>
+<span class="inline-block text-xs font-medium text-secondary bg-secondary-container/60 px-2.5 py-1 rounded-full mb-3">Cây công trình</span>
+<h3 class="font-headline text-xl font-bold text-primary mb-2">Cây Chuông Vàng</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-5">
+                Sắc hoa vàng rực rỡ khi vào mùa, tán cây gọn gàng, phù hợp trồng dọc lối đi, sân vườn biệt thự và cảnh quan đô thị.
+              </p>
+</div>
+<a class="inline-flex items-center justify-between w-full pt-4 border-t border-surface-container-high text-sm font-medium text-primary hover:text-tertiary-container transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" href="#lien-he">
+<span>Liên hệ báo giá</span>
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</a>
+</div>
+</article>
+</div>
+<div class="hidden text-center py-12 bg-surface-container-low rounded-xl mt-6" id="empty-state">
+<p class="font-headline text-xl text-primary mb-2">Không tìm thấy sản phẩm phù hợp</p>
+<p class="text-sm text-on-surface-variant">Vui lòng thử lại với từ khóa khác hoặc chọn danh mục "Tất cả".</p>
+</div>
+</section>
+<!-- Shop Introduction & Plant Care -->
+<section class="w-full bg-surface-container-low py-16 md:py-24 mt-8">
+<div class="max-w-7xl mx-auto px-4 md:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+<div class="lg:col-span-5">
+<p class="text-xs font-medium text-secondary uppercase tracking-wider mb-2">Về chúng tôi</p>
+<h2 class="font-headline text-3xl md:text-4xl font-bold text-primary mb-5">
+              Tiệm cây nhà Gạo &amp; triết lý chăm cây
+            </h2>
+<p class="text-on-surface-variant text-base leading-relaxed mb-4">
+              Tiệm cây nhà Gạo ra đời từ niềm yêu thích với nhịp sống chậm và mảng xanh tự nhiên. Chúng tôi chú trọng vào việc chọn lọc những chậu hoa, cây cảnh khỏe mạnh, phù hợp với điều kiện khí hậu và ánh sáng thực tế tại từng không gian.
+            </p>
+<p class="text-on-surface-variant text-base leading-relaxed">
+              Mỗi loại cây đều có nhu cầu riêng. Dưới đây là ba nguyên tắc cơ bản giúp bạn chăm sóc cây xanh bền bỉ hơn mỗi ngày.
+            </p>
+</div>
+<div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-5">
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm">
+<div class="w-11 h-11 rounded-full bg-secondary-container flex items-center justify-center text-primary mb-4">
+<span class="material-symbols-outlined">wb_sunny</span>
+</div>
+<h3 class="font-headline text-xl font-bold text-primary mb-2">Ánh sáng</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+                Đặt cây nội thất ở nơi có ánh sáng tán xạ nhẹ; các dòng hoa và cây công trình cần nắng trực tiếp từ 4–6 giờ mỗi ngày.
+              </p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm">
+<div class="w-11 h-11 rounded-full bg-secondary-container flex items-center justify-center text-primary mb-4">
+<span class="material-symbols-outlined">water_drop</span>
+</div>
+<h3 class="font-headline text-xl font-bold text-primary mb-2">Tưới nước</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+                Kiểm tra độ ẩm bề mặt đất trước khi tưới. Chỉ bổ sung nước khi lớp đất mặt đã se khô để tránh tình trạng úng rễ.
+              </p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm">
+<div class="w-11 h-11 rounded-full bg-secondary-container flex items-center justify-center text-primary mb-4">
+<span class="material-symbols-outlined">eco</span>
+</div>
+<h3 class="font-headline text-xl font-bold text-primary mb-2">Đất trồng</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+                Ưu tiên giá thể tơi xốp, thoát nước tốt và giàu mùn hữu cơ giúp bộ rễ thông thoáng và hấp thu dinh dưỡng ổn định.
+              </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="w-full max-w-7xl mx-auto px-4 md:px-8 py-16 md:py-24" id="lien-he">
+<div class="bg-surface-container-lowest rounded-xl p-8 md:p-12 shadow-sm">
+<div class="max-w-2xl mb-10">
+<p class="text-xs font-medium text-secondary uppercase tracking-wider mb-2">Kết nối với tiệm</p>
+<h2 class="font-headline text-3xl md:text-4xl font-bold text-primary mb-3">Liên hệ tư vấn &amp; báo giá</h2>
+<p class="text-on-surface-variant text-base">
+            Quý khách cần tìm hiểu thêm về kích thước cây, hình ảnh thực tế hoặc tư vấn chọn cây phù hợp không gian, vui lòng liên hệ qua các kênh dưới đây.
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="p-6 rounded-xl bg-surface-container-low flex items-start gap-4">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-xl">call</span>
+</div>
+<div>
+<h3 class="text-sm font-semibold text-primary mb-1">Số điện thoại</h3>
+<p class="text-sm text-on-surface-variant">[Đang cập nhật]</p>
+</div>
+</div>
+<div class="p-6 rounded-xl bg-surface-container-low flex items-start gap-4">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-xl">location_on</span>
+</div>
+<div>
+<h3 class="text-sm font-semibold text-primary mb-1">Địa chỉ</h3>
+<p class="text-sm text-on-surface-variant">[Đang cập nhật]</p>
+</div>
+</div>
+<div class="p-6 rounded-xl bg-surface-container-low flex items-start gap-4">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-xl">share</span>
+</div>
+<div>
+<h3 class="text-sm font-semibold text-primary mb-1">Mạng xã hội</h3>
+<p class="text-sm text-on-surface-variant">[Đang cập nhật]</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-surface-container-low">
+<div class="w-full max-w-7xl mx-auto px-4 md:px-8 py-12">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-10 border-b border-outline-variant/40">
+<div>
+<a class="font-headline text-xl font-bold text-primary inline-block mb-3" href="#trang-chu">
+            Tiệm cây nhà Gạo
+          </a>
+<p class="text-sm text-on-surface-variant leading-relaxed max-w-xs">
+            Chuyên giới thiệu các dòng hoa, cây cảnh nội thất và cây công trình mang lại không gian sống xanh mát.
+          </p>
+</div>
+<div>
+<h4 class="text-sm font-semibold text-primary mb-4">Điều hướng</h4>
+<ul class="space-y-2.5 text-sm">
+<li><a class="text-primary font-semibold hover:text-primary transition-colors duration-200" href="#trang-chu">Trang chủ</a></li>
+<li><a class="text-on-surface-variant font-body hover:text-primary transition-colors duration-200" data-filter-link="Hoa" href="#danh-muc">Hoa</a></li>
+<li><a class="text-on-surface-variant font-body hover:text-primary transition-colors duration-200" data-filter-link="Cây cảnh" href="#danh-muc">Cây cảnh</a></li>
+<li><a class="text-on-surface-variant font-body hover:text-primary transition-colors duration-200" data-filter-link="Cây công trình" href="#danh-muc">Cây công trình</a></li>
+<li><a class="text-on-surface-variant font-body hover:text-primary transition-colors duration-200" href="#lien-he">Liên hệ</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-sm font-semibold text-primary mb-4">Thông tin liên hệ</h4>
+<ul class="space-y-2.5 text-sm text-on-surface-variant">
+<li><span class="font-medium text-on-surface">Số điện thoại:</span> [Đang cập nhật]</li>
+<li><span class="font-medium text-on-surface">Địa chỉ:</span> [Đang cập nhật]</li>
+<li><span class="font-medium text-on-surface">Mạng xã hội:</span> [Đang cập nhật]</li>
+</ul>
+</div>
+</div>
+<div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-on-surface-variant">
+<p>© 2025 Tiệm cây nhà Gạo. Bảo lưu mọi quyền.</p>
+</div>
+</div>
+</footer>
+<script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileMenuIcon = mobileMenuBtn.querySelector('.material-symbols-outlined');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isExpanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+      mobileMenuBtn.setAttribute('aria-expanded', String(!isExpanded));
+      mobileMenu.classList.toggle('hidden');
+      mobileMenuIcon.textContent = isExpanded ? 'menu' : 'close';
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        mobileMenuIcon.textContent = 'menu';
+      });
+    });
+
+    // Interactive catalog search & category filter
+    const searchInput = document.getElementById('catalog-search');
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const categoryCards = document.querySelectorAll('[data-category-card]');
+    const filterLinks = document.querySelectorAll('[data-filter-link]');
+    const productCards = document.querySelectorAll('.product-card');
+    const productCount = document.getElementById('product-count');
+    const emptyState = document.getElementById('empty-state');
+
+    let activeCategory = 'Tất cả';
+
+    function applyFilters() {
+      const query = searchInput.value.trim().toLowerCase();
+      let visibleCount = 0;
+
+      productCards.forEach(card => {
+        const cardCategory = card.getAttribute('data-category');
+        const cardName = card.getAttribute('data-name').toLowerCase();
+        const matchesCategory = activeCategory === 'Tất cả' || cardCategory === activeCategory;
+        const matchesQuery = cardName.includes(query);
+
+        if (matchesCategory && matchesQuery) {
+          card.classList.remove('hidden');
+          visibleCount++;
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+
+      productCount.textContent = `Hiển thị ${visibleCount} sản phẩm`;
+      emptyState.classList.toggle('hidden', visibleCount > 0);
+    }
+
+    function setActiveFilter(category) {
+      activeCategory = category;
+      filterButtons.forEach(btn => {
+        const isSelected = btn.getAttribute('data-filter') === category;
+        btn.classList.toggle('bg-primary-container', isSelected);
+        btn.classList.toggle('text-on-primary', isSelected);
+        btn.classList.toggle('bg-surface-container-lowest', !isSelected);
+        btn.classList.toggle('text-on-surface-variant', !isSelected);
+      });
+      applyFilters();
+    }
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        setActiveFilter(btn.getAttribute('data-filter'));
+      });
+    });
+
+    categoryCards.forEach(card => {
+      card.addEventListener('click', () => {
+        const category = card.getAttribute('data-category-card');
+        setActiveFilter(category);
+        document.getElementById('san-pham').scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    filterLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        const category = link.getAttribute('data-filter-link');
+        setActiveFilter(category);
+      });
+    });
+
+    searchInput.addEventListener('input', applyFilters);
+  </script>
+</body></html>
